@@ -1,0 +1,42 @@
+
+/* ---- Arclight detail layer (GTK 3) ---- */
+/* Lit hairline under title bars and toolbars: the one constant HUD cue in every window. */
+headerbar, .titlebar:not(.default-decoration) { box-shadow: inset 0 -1px {{hair}}; }
+headerbar:backdrop, .titlebar:not(.default-decoration):backdrop { box-shadow: inset 0 -1px {{line_soft}}; }
+
+/* Indicators glow; areas that carry text never do. */
+progressbar progress { background-color: {{bright}}; background-image: linear-gradient(to right, {{mid}}, {{bright}}); border: none; }
+scale highlight { background-color: {{bright}}; background-image: linear-gradient(to right, {{mid}}, {{bright}}); }
+scale.vertical highlight { background-image: linear-gradient(to top, {{mid}}, {{bright}}); }
+scale highlight:disabled, scale highlight:disabled:backdrop { background-color: {{line}}; background-image: none; }
+levelbar block.filled { background-color: {{bright}}; border-color: {{bright}}; }
+
+/* Same visible keyboard focus everywhere, instead of a faint dashed box. */
+* { outline-color: {{focus}}; outline-style: solid; }
+
+entry:focus, spinbutton:focus { box-shadow: inset 0 0 0 1px {{focus}}; }
+spinbutton entry:focus { box-shadow: none; }
+entry selection, textview text selection, .view text selection { background-color: {{fill}}; color: {{on_fill}}; }
+
+scrollbar slider { background-color: {{scroll}}; }
+scrollbar slider:hover { background-color: {{muted}}; }
+scrollbar slider:hover:active { background-color: {{bright}}; }
+
+tooltip, tooltip.background { background-color: {{header}}; border: 1px solid {{hair}}; color: {{text}}; box-shadow: none; }
+tooltip * { background-color: transparent; color: {{text}}; }
+
+/* Terminal: no light strip around the text area. */
+vte-terminal, terminal-window { background-color: {{term}}; color: {{text}}; }
+
+/* Nemo: calmer sidebar, clear drop target. */
+.nemo-window .sidebar .view, .nemo-window .sidebar iconview { background-color: {{window}}; }
+.nemo-window .sidebar .view:selected { background-color: {{fill}}; color: {{on_fill}}; }
+
+/* Pressed and toggled buttons: accent tint instead of neutral grey. */
+button:checked, button:active { background-color: {{tint_solid}}; border-color: {{line}}; }
+button:checked { color: {{strong}}; box-shadow: inset 0 -2px {{hair}}; }
+button:checked:disabled { box-shadow: none; }
+.linked:not(.vertical).path-bar button:checked, .path-bar button:checked { box-shadow: none; }
+
+/* No dashed lines at scroll edges. */
+scrolledwindow undershoot.top, scrolledwindow undershoot.bottom, scrolledwindow undershoot.left, scrolledwindow undershoot.right { background-image: none; background-color: transparent; }

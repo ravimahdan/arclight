@@ -1,0 +1,62 @@
+
+/* ---- Arclight detail layer (Cinnamon shell) ----
+   No blur and no images behind text: flat colours and one shadow, so the compositor stays fast. */
+.menu { color: {{text}}; background-color: {{glass}}; border: 1px solid {{hair}}; border-radius: 10px; box-shadow: 0 4px 14px {{shadow}}; }
+.menu-top, .menu-bottom, .menu-left, .menu-right { border-radius: 10px; }
+.popup-sub-menu { background-color: {{header}}; border-radius: 8px; box-shadow: none; }
+.popup-menu-item { border-radius: 6px; }
+.popup-menu-item:active { background-color: {{fill}}; color: {{on_fill}}; }
+.popup-separator-menu-item { -gradient-start: {{line_soft}}; -gradient-end: {{line_soft}}; }
+
+/* Panel: slate glass with a lit edge. */
+#panel { background-color: {{pane 0.90}}; color: {{text}}; }
+.panel-top { box-shadow: 0 1px {{hair}}; }
+.panel-bottom { box-shadow: 0 -1px {{hair}}; }
+.panel-left { box-shadow: 1px 0 {{hair}}; }
+.panel-right { box-shadow: -1px 0 {{hair}}; }
+.applet-box { border-radius: 6px; }
+.applet-box:hover, .applet-box:checked { background-color: {{tint}}; color: {{bright}}; }
+
+/* Task list: running = quiet line, focused = lit line. */
+.grouped-window-list-item-box, .window-list-item-box { border-radius: 5px 5px 0 0; border-color: rgba(0,0,0,0); }
+.grouped-window-list-item-box:hover, .window-list-item-box:hover { background-color: {{tint}}; color: {{strong}}; }
+.grouped-window-list-item-box:active, .window-list-item-box:active { background-color: rgba(0,0,0,0); border-color: {{muted}}; }
+.grouped-window-list-item-box:checked, .grouped-window-list-item-box:focus,
+.window-list-item-box:checked, .window-list-item-box:focus { background-color: {{tint}}; border-color: {{bright}}; color: {{strong}}; }
+.grouped-window-list-badge { background-color: {{fill}}; color: {{on_fill}}; border-radius: 9px; }
+.grouped-window-list-item-demands-attention, .window-list-item-demands-attention { background-color: rgba(224, 160, 90, 0.30); }
+
+/* App menu */
+.appmenu-sidebar, .menu-favorites-box { background-color: {{header}}; border-color: rgba(0,0,0,0); }
+.appmenu-application-button-selected, .menu-application-button-selected { background-color: {{fill}}; color: {{on_fill}}; border-radius: 6px; }
+.appmenu-category-button-selected, .menu-category-button-selected { background-color: {{tint}}; color: {{bright}}; border-radius: 6px; }
+#menu-search-entry, #appmenu-search-entry { background-color: {{view}}; border: 1px solid {{line}}; border-radius: 8px; color: {{text}}; }
+#menu-search-entry:focus, #appmenu-search-entry:focus { background-color: {{view}}; border: 1px solid {{bright}}; color: {{strong}}; }
+
+/* Volume and brightness bars */
+.popup-slider-menu-item, .slider, .sound-seek-slider {
+  -slider-background-color: {{line}}; -slider-active-background-color: {{bright}};
+  -slider-border-color: rgba(0,0,0,0); -slider-active-border-color: rgba(0,0,0,0); -slider-border-width: 0px; }
+
+/* On-screen displays and notifications: HUD cards */
+#notification { background-color: {{glass}}; border: 1px solid {{hair}}; border-radius: 10px; color: {{text}}; box-shadow: 0 4px 14px {{shadow}}; }
+.workspace-switch-osd, .info-osd, .media-keys-osd { background-color: {{glass}}; border: 1px solid {{hair}}; border-radius: 14px; color: {{text}}; }
+#Tooltip { background-color: {{header}}; border: 1px solid {{hair}}; border-radius: 6px; color: {{text}}; }
+.switcher-list { background-color: {{glass}}; border: 1px solid {{hair}}; border-radius: 12px; }
+.switcher-list .item-box:selected { background-color: {{tint}}; border: 1px solid {{bright}}; }
+.dialog { background-color: {{window}}; border: 1px solid {{hair}}; border-radius: 12px; }
+
+/* Calendar */
+.calendar-events-main-box { background-color: {{header}}; border-radius: 8px; }
+.calendar-today, .calendar-today:hover { background-color: {{fill}}; color: {{on_fill}}; border-radius: 6px; }
+.calendar-other-month-day { color: {{muted}}; }
+
+/* Overview */
+.window-border { border: 2px solid {{bright}}; border-radius: 4px; }
+.window-caption { background-color: {{glass}}; border: 1px solid {{hair}}; border-radius: 8px; color: {{text}}; }
+.tile-preview { background-color: {{tint}}; border: 1px solid {{bright}}; border-radius: 6px; }
+
+/* Desklets */
+.desklet-with-borders { background-color: {{pane 0.80}}; border: 1px solid {{hair}}; border-radius: 12px; }
+.desklet-header { background-color: {{pane 0.92}}; border: 1px solid {{hair}}; }
+.desklet-with-borders-and-header { background-color: {{pane 0.80}}; border: 1px solid {{hair}}; border-top-width: 0; }

@@ -1,0 +1,578 @@
+{
+"colours": {
+"b": [
+"#74a9ee",
+"#2d62ad"
+],
+"c": [
+"#5cc4d8",
+"#0f6b80"
+],
+"g": [
+"#7ccb98",
+"#256f3e"
+],
+"p": [
+"#b196ea",
+"#6f4bb5"
+],
+"r": [
+"#e58585",
+"#b03a3a"
+],
+"w": [
+"#d5e2ec",
+"#3c4d5b"
+],
+"y": [
+"#e0b060",
+"#8a5a10"
+]
+},
+"drawings": {
+"applet": [
+"g",
+"<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3 14.8h18\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"17.6\" cy=\"16.9\" r=\".9\" fill=\"COLOUR\"/><circle cx=\"14.6\" cy=\"16.9\" r=\".9\" fill=\"COLOUR\"/>"
+],
+"archive": [
+"y",
+"<rect x=\"3.5\" y=\"4\" width=\"17\" height=\"5\" rx=\"1.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.2 9v9.5A1.6 1.6 0 0 0 6.8 20h10.4a1.6 1.6 0 0 0 1.6-1.5V9\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 13h4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"battery": [
+"g",
+"<rect x=\"2.8\" y=\"7.5\" width=\"16\" height=\"9\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M21.5 11v2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"5.6\" y=\"10.2\" width=\"7.4\" height=\"3.6\" rx=\".8\" fill=\"COLOUR\"/>"
+],
+"bell": [
+"y",
+"<path d=\"M6 16.3V11a6 6 0 0 1 12 0v5.3l1.5 1.7h-15z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 20.8h4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"blocks": [
+"g",
+"<rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16.5 4v7M13 7.5h7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"bolt": [
+"y",
+"<path d=\"M13 3L5.5 13.5H11L10 21l8-11h-5.6z\" fill=\"COLOUR\" fill-opacity=\"0.22\"/><path d=\"M13 3L5.5 13.5H11L10 21l8-11h-5.6z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"books": [
+"y",
+"<rect x=\"3.5\" y=\"4\" width=\"4.5\" height=\"16\" rx=\"1\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"8\" y=\"4\" width=\"4.5\" height=\"16\" rx=\"1\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 5.6l3.6-1 3.9 14.7-3.6 1z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"briefcase": [
+"y",
+"<rect x=\"3\" y=\"7.5\" width=\"18\" height=\"12\" rx=\"2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.5 7.5v-2A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5v2M3 12.7h18\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"calculator": [
+"y",
+"<rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"3.6\" rx=\".9\" fill=\"COLOUR\"/><circle cx=\"8.9\" cy=\"13.4\" r=\"1.1\" fill=\"COLOUR\"/><circle cx=\"12\" cy=\"13.4\" r=\"1.1\" fill=\"COLOUR\"/><circle cx=\"15.1\" cy=\"13.4\" r=\"1.1\" fill=\"COLOUR\"/><circle cx=\"8.9\" cy=\"17\" r=\"1.1\" fill=\"COLOUR\"/><circle cx=\"12\" cy=\"17\" r=\"1.1\" fill=\"COLOUR\"/><circle cx=\"15.1\" cy=\"17\" r=\"1.1\" fill=\"COLOUR\"/>"
+],
+"calendar": [
+"r",
+"<rect x=\"4\" y=\"5\" width=\"16\" height=\"15.5\" rx=\"2.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 10h16M8.5 3v4M15.5 3v4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"13.2\" y=\"13.2\" width=\"3.6\" height=\"3.6\" rx=\".8\" fill=\"COLOUR\"/>"
+],
+"camera": [
+"p",
+"<path d=\"M5 8.3h2.8L9.3 6h5.4l1.5 2.3H19A1.5 1.5 0 0 1 20.5 9.8v8A1.5 1.5 0 0 1 19 19.3H5a1.5 1.5 0 0 1-1.5-1.5v-8A1.5 1.5 0 0 1 5 8.3z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"13.5\" r=\"3.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"cap": [
+"b",
+"<path d=\"M2.5 9.5L12 5l9.5 4.5L12 14z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6.5 11.7V16c3 2.6 8 2.6 11 0v-4.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"chip": [
+"g",
+"<rect x=\"6.5\" y=\"6.5\" width=\"11\" height=\"11\" rx=\"1.9\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\".9\" fill=\"COLOUR\"/><path d=\"M9.5 3v3.5M14.5 3v3.5M9.5 17.5V21M14.5 17.5V21M3 9.5h3.5M3 14.5h3.5M17.5 9.5H21M17.5 14.5H21\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"clock": [
+"c",
+"<circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 7v5l3.5 2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"code": [
+"g",
+"<path d=\"M8 7l-5 5 5 5M16 7l5 5-5 5M13.7 5l-3.4 14\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"compare": [
+"c",
+"<path d=\"M4 8h14l-3.6-3.6M20 16H6l3.6 3.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"desklet": [
+"g",
+"<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"12\" y=\"7.3\" width=\"6\" height=\"5\" rx=\"1\" fill=\"COLOUR\"/><path d=\"M6.5 8h2.6M6.5 11.5h2.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"desktop": [
+"c",
+"<rect x=\"3\" y=\"4.5\" width=\"18\" height=\"12.5\" rx=\"2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.5 20.5h7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"6\" y=\"7.5\" width=\"2.8\" height=\"2.8\" rx=\".7\" fill=\"COLOUR\"/><rect x=\"6\" y=\"11.6\" width=\"2.8\" height=\"2.8\" rx=\".7\" fill=\"COLOUR\"/>"
+],
+"disk": [
+"b",
+"<rect x=\"3.5\" y=\"4\" width=\"17\" height=\"16\" rx=\"2.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.5 14.5h17\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"16.8\" cy=\"17.3\" r=\"1.1\" fill=\"COLOUR\"/><path d=\"M7 17.3h5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"display": [
+"b",
+"<rect x=\"3\" y=\"4.5\" width=\"18\" height=\"12\" rx=\"2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 16.5V20M8 20h8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"document": [
+"r",
+"<path d=\"M14 3.5H6.5A1.5 1.5 0 0 0 5 5v14a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19V8.5z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 3.5V8.5h5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.5 13h7M8.5 16.5h5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"drop": [
+"p",
+"<path d=\"M12 3.5c3.6 4.2 5.9 7.2 5.9 10.4a5.9 5.9 0 0 1-11.8 0c0-3.2 2.3-6.2 5.9-10.4z\" fill=\"COLOUR\" fill-opacity=\"0.22\"/><path d=\"M12 3.5c3.6 4.2 5.9 7.2 5.9 10.4a5.9 5.9 0 0 1-11.8 0c0-3.2 2.3-6.2 5.9-10.4z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"editor": [
+"b",
+"<rect x=\"5\" y=\"3.5\" width=\"14\" height=\"17\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.5 8h7M8.5 12h7M8.5 16h4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"files": [
+"c",
+"<path d=\"M3.5 7v11A1.5 1.5 0 0 0 5 19.5h14a1.5 1.5 0 0 0 1.5-1.5V9A1.5 1.5 0 0 0 19 7.5h-7L9.7 5H5A1.5 1.5 0 0 0 3.5 6.5z\" fill=\"COLOUR\" fill-opacity=\"0.22\"/><path d=\"M3.5 7v11A1.5 1.5 0 0 0 5 19.5h14a1.5 1.5 0 0 0 1.5-1.5V9A1.5 1.5 0 0 0 19 7.5h-7L9.7 5H5A1.5 1.5 0 0 0 3.5 6.5z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M9 14h6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"flask": [
+"g",
+"<path d=\"M9.3 3.5h5.4M10.5 3.5v6L5 18.3a1.5 1.5 0 0 0 1.3 2.2h11.4a1.5 1.5 0 0 0 1.3-2.2L13.5 9.5v-6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7.6 15h8.8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"font": [
+"w",
+"<path d=\"M5 19.5L11.3 5h1.4L19 19.5M7.4 14.2h9.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"game": [
+"r",
+"<path d=\"M7.5 7.5h9a5 5 0 0 1 4.9 6l-.7 3.3a2 2 0 0 1-3.5.900L15 15.5H9l-2.2 2.2a2 2 0 0 1-3.5-.9l-.7-3.3a5 5 0 0 1 4.9-6z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.3 10v3.2M6.7 11.6h3.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"15.3\" cy=\"12.6\" r=\"1\" fill=\"COLOUR\"/><circle cx=\"17.7\" cy=\"10.6\" r=\"1\" fill=\"COLOUR\"/>"
+],
+"gear": [
+"w",
+"<circle cx=\"12\" cy=\"12\" r=\"2.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"12\" r=\"6.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 2.8v2.7M12 18.5v2.7M2.8 12h2.7M18.5 12h2.7M5.5 5.5l1.9 1.9M16.6 16.6l1.9 1.9M5.5 18.5l1.9-1.9M16.6 7.4l1.9-1.9\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"gesture": [
+"c",
+"<circle cx=\"12\" cy=\"14\" r=\"3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 14a6 6 0 0 1 12 0M12 3.5v4M9.8 5.5L12 3.3l2.2 2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"globe": [
+"b",
+"<circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.5 12h17M12 3.5c2.9 2.5 4.2 5.4 4.2 8.5s-1.3 6-4.2 8.5c-2.9-2.5-4.2-5.4-4.2-8.5s1.3-6 4.2-8.5z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"grid": [
+"c",
+"<circle cx=\"6\" cy=\"6\" r=\"1.7\" fill=\"COLOUR\"/><circle cx=\"12\" cy=\"6\" r=\"1.7\" fill=\"COLOUR\"/><circle cx=\"18\" cy=\"6\" r=\"1.7\" fill=\"COLOUR\"/><circle cx=\"6\" cy=\"12\" r=\"1.7\" fill=\"COLOUR\"/><circle cx=\"12\" cy=\"12\" r=\"1.7\" fill=\"COLOUR\"/><circle cx=\"18\" cy=\"12\" r=\"1.7\" fill=\"COLOUR\"/><circle cx=\"6\" cy=\"18\" r=\"1.7\" fill=\"COLOUR\"/><circle cx=\"12\" cy=\"18\" r=\"1.7\" fill=\"COLOUR\"/><circle cx=\"18\" cy=\"18\" r=\"1.7\" fill=\"COLOUR\"/>"
+],
+"heart": [
+"r",
+"<path d=\"M12 20C5.5 15.5 3.5 12.3 3.5 9.2A4.3 4.3 0 0 1 12 7.5a4.3 4.3 0 0 1 8.5 1.7C20.5 12.3 18.5 15.5 12 20z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"help": [
+"b",
+"<circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M9.5 9.6a2.6 2.6 0 1 1 3.8 2.3c-.9.5-1.3 1-1.3 2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"17\" r=\"1.2\" fill=\"COLOUR\"/>"
+],
+"image": [
+"p",
+"<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8.6\" cy=\"9.4\" r=\"1.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 17l5-4.6 3.4 3 3.6-4.2 4.4 5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"info": [
+"b",
+"<circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 11.2v5.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"7.8\" r=\"1.3\" fill=\"COLOUR\"/>"
+],
+"key": [
+"y",
+"<circle cx=\"8\" cy=\"15.7\" r=\"4.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M11.1 12.7L19.5 4.3M16 7.8l3 3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"keyboard": [
+"w",
+"<rect x=\"2.5\" y=\"6.5\" width=\"19\" height=\"11\" rx=\"2.4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.3\" cy=\"10.2\" r=\"1\" fill=\"COLOUR\"/><circle cx=\"10.1\" cy=\"10.2\" r=\"1\" fill=\"COLOUR\"/><circle cx=\"13.9\" cy=\"10.2\" r=\"1\" fill=\"COLOUR\"/><circle cx=\"17.7\" cy=\"10.2\" r=\"1\" fill=\"COLOUR\"/><path d=\"M8 14h8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"lock": [
+"y",
+"<rect x=\"5\" y=\"10.5\" width=\"14\" height=\"10\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"15.5\" r=\"1.5\" fill=\"COLOUR\"/>"
+],
+"mail": [
+"b",
+"<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.8 7l8.2 6.2L20.2 7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"menu": [
+"c",
+"<rect x=\"4\" y=\"3.5\" width=\"13\" height=\"17\" rx=\"2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7.5 8h6M7.5 12h4M7.5 16h2.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13.5 11.5l8 3.4-3.5 1.3-1.3 3.5z\" fill=\"COLOUR\"/>"
+],
+"monitor": [
+"g",
+"<path d=\"M3 13h4l2.6-7 4 12.5 2.8-7.5 1.2 2H21\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"moon": [
+"y",
+"<path d=\"M19.8 14.3A8.2 8.2 0 1 1 9.7 4.2a6.7 6.7 0 0 0 10.1 10.1z\" fill=\"COLOUR\" fill-opacity=\"0.22\"/><path d=\"M19.8 14.3A8.2 8.2 0 1 1 9.7 4.2a6.7 6.7 0 0 0 10.1 10.1z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"mouse": [
+"w",
+"<rect x=\"7\" y=\"3.5\" width=\"10\" height=\"17\" rx=\"5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 7v3.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"music": [
+"p",
+"<path d=\"M9 17.4V5.6l10-2v11.8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.5\" cy=\"17.4\" r=\"2.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"16.5\" cy=\"15.4\" r=\"2.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"nearby": [
+"b",
+"<circle cx=\"6.8\" cy=\"12\" r=\"2.2\" fill=\"COLOUR\"/><path d=\"M11.3 7.6a6.3 6.3 0 0 1 0 8.8M15 4.8a10.5 10.5 0 0 1 0 14.4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"network": [
+"b",
+"<circle cx=\"12\" cy=\"5.5\" r=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"5.5\" cy=\"18\" r=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"18.5\" cy=\"18\" r=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M11 7.7l-4.4 8.2M13 7.7l4.4 8.2M7.9 18h8.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"note": [
+"y",
+"<path d=\"M6 4h12a1.5 1.5 0 0 1 1.5 1.5V14L14 19.5H6A1.5 1.5 0 0 1 4.5 18V5.5A1.5 1.5 0 0 1 6 4z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M19.5 14H15.5A1.5 1.5 0 0 0 14 15.5v4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 8.5h8M8 12h4.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"omega": [
+"w",
+"<path d=\"M4.5 19.5h4.7v-2.1a7 7 0 1 1 5.6 0v2.1h4.7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"onoff": [
+"r",
+"<path d=\"M12 3.5v8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7.2 6.4a7.8 7.8 0 1 0 9.6 0\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"palette": [
+"p",
+"<path d=\"M12 3.5a8.5 8.5 0 0 0 0 17c1.7 0 2.2-1.1 1.7-2.3-.6-1.5.400-2.8 2-2.8h2a2.8 2.8 0 0 0 2.8-2.8C20.5 7.5 16.7 3.5 12 3.5z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"8\" cy=\"11\" r=\"1.2\" fill=\"COLOUR\"/><circle cx=\"11.3\" cy=\"7.6\" r=\"1.2\" fill=\"COLOUR\"/><circle cx=\"15.7\" cy=\"9\" r=\"1.2\" fill=\"COLOUR\"/>"
+],
+"panel": [
+"c",
+"<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"3\" y=\"15\" width=\"18\" height=\"5\" rx=\"2\" fill=\"COLOUR\"/><path d=\"M7 8.5h4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"pencil": [
+"y",
+"<path d=\"M4 20l1-4.2L16 4.8 19.2 8 8.2 19z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13.4 7.4l3.2 3.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"person": [
+"b",
+"<circle cx=\"12\" cy=\"5\" r=\"2\" fill=\"COLOUR\"/><path d=\"M4.5 9.5c5 1.4 10 1.4 15 0M12 10.8v4M12 14.8l-3.5 6M12 14.8l3.5 6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"plug": [
+"y",
+"<path d=\"M8.5 3.5v4.5M15.5 3.5v4.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 8h12v3a6 6 0 0 1-12 0z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 17v4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"printer": [
+"w",
+"<path d=\"M7 9V4h10v5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7 17H5a1.5 1.5 0 0 1-1.5-1.5v-5A1.5 1.5 0 0 1 5 9h14a1.5 1.5 0 0 1 1.5 1.5v5A1.5 1.5 0 0 1 19 17h-2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"7\" y=\"14\" width=\"10\" height=\"6.5\" rx=\"1\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"privacy": [
+"r",
+"<path d=\"M3 12s3.2-6 9-6 9 6 9 6-3.2 6-9 6-9-6-9-6z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"12\" r=\"2.7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 19.5l14-15\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"rename": [
+"c",
+"<path d=\"M4 6.5h12M4 12h7M4 17.5h5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12.5 19.5l.6-2.7 6-6 2.1 2.1-6 6z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"restore": [
+"g",
+"<path d=\"M4.6 13.5a7.7 7.7 0 1 0 2.1-7L4 9.2M4 4.5v4.7h4.7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 8.3v4.2l3 1.8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"roller": [
+"p",
+"<rect x=\"3.8\" y=\"4\" width=\"13\" height=\"5.2\" rx=\"1.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16.8 6.6H20V12h-8v2.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"10.4\" y=\"14.6\" width=\"3.2\" height=\"6\" rx=\"1\" fill=\"COLOUR\"/>"
+],
+"scanner": [
+"w",
+"<rect x=\"3.5\" y=\"13\" width=\"17\" height=\"6.5\" rx=\"1.7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 9.5l14-4.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7 16.3h5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"screenshot": [
+"p",
+"<path d=\"M4 8.5V6a2 2 0 0 1 2-2h2.5M15.5 4H18a2 2 0 0 1 2 2v2.5M20 15.5V18a2 2 0 0 1-2 2h-2.5M8.5 20H6a2 2 0 0 1-2-2v-2.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"12\" cy=\"12\" r=\"3.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"scroll": [
+"c",
+"<rect x=\"4\" y=\"3.5\" width=\"16\" height=\"17\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16.3 7.5v5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M7.5 8h5M7.5 12h5M7.5 16h5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"servers": [
+"b",
+"<rect x=\"4\" y=\"4\" width=\"16\" height=\"6.7\" rx=\"1.8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"4\" y=\"13.3\" width=\"16\" height=\"6.7\" rx=\"1.8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"7.7\" cy=\"7.35\" r=\"1.1\" fill=\"COLOUR\"/><circle cx=\"7.7\" cy=\"16.65\" r=\"1.1\" fill=\"COLOUR\"/><path d=\"M12 7.35h4.5M12 16.65h4.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"settings": [
+"c",
+"<path d=\"M4 7h8.8M17.2 7H20M4 12h2.8M11.2 12H20M4 17h8.8M17.2 17H20\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"15\" cy=\"7\" r=\"2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"9\" cy=\"12\" r=\"2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"15\" cy=\"17\" r=\"2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"shield": [
+"g",
+"<path d=\"M12 3.5l7.5 2.7V12c0 4.3-3 7-7.5 8.7C7.5 19 4.5 16.3 4.5 12V6.2z\" fill=\"COLOUR\" fill-opacity=\"0.22\"/><path d=\"M12 3.5l7.5 2.7V12c0 4.3-3 7-7.5 8.7C7.5 19 4.5 16.3 4.5 12V6.2z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.7 12l2.4 2.4 4.3-4.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"sound": [
+"c",
+"<path d=\"M4 9.5v5h3.5l4.5 4v-13l-4.5 4z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M15 9a4.2 4.2 0 0 1 0 6M17.7 6.3a8 8 0 0 1 0 11.4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"spaces": [
+"c",
+"<rect x=\"3.5\" y=\"4.5\" width=\"7.5\" height=\"6.5\" rx=\"1.5\" fill=\"COLOUR\"/><rect x=\"13\" y=\"4.5\" width=\"7.5\" height=\"6.5\" rx=\"1.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"3.5\" y=\"13\" width=\"7.5\" height=\"6.5\" rx=\"1.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"13\" y=\"13\" width=\"7.5\" height=\"6.5\" rx=\"1.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"sparkle": [
+"p",
+"<path d=\"M10 4l1.9 5.1L17 11l-5.1 1.9L10 18l-1.9-5.1L3 11l5.1-1.9z\" fill=\"COLOUR\"/><path d=\"M18 14l1 2.7 2.7 1-2.7 1-1 2.7-1-2.7-2.7-1 2.7-1z\" fill=\"COLOUR\"/>"
+],
+"star": [
+"y",
+"<path d=\"M12 3.8l2.5 5.2 5.7.800-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"stick": [
+"c",
+"<rect x=\"7.5\" y=\"9\" width=\"9\" height=\"11.5\" rx=\"2.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"9.3\" y=\"3.5\" width=\"5.4\" height=\"5.5\" rx=\".9\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 13v3.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"store": [
+"g",
+"<path d=\"M5.6 8h12.8l1 11.2a1.3 1.3 0 0 1-1.3 1.4H5.9a1.3 1.3 0 0 1-1.3-1.4z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.6 11V7.2a3.4 3.4 0 0 1 6.8 0V11\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"tablet": [
+"w",
+"<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.6\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 15.5l.7-2.7 5.3-5.3 2 2-5.3 5.3z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"terminal": [
+"g",
+"<path d=\"M4 6.5l5.5 5.5L4 17.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 18h8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"typing": [
+"w",
+"<rect x=\"3\" y=\"4.5\" width=\"18\" height=\"15\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 15.5L12 8l4 7.5M9.4 13h5.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"update": [
+"g",
+"<circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 16.2V8.4M8.6 11.6L12 8.2l3.4 3.4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"usage": [
+"b",
+"<path d=\"M11 4.5A8.2 8.2 0 1 0 19.5 13H11z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14.5 3.5a7 7 0 0 1 6 6h-6z\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"user": [
+"b",
+"<circle cx=\"12\" cy=\"8\" r=\"3.9\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4.5 20a7.5 7.5 0 0 1 15 0\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"users": [
+"b",
+"<circle cx=\"9\" cy=\"8.5\" r=\"3.4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3 19.5a6 6 0 0 1 12 0\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M15.5 5.4a3.3 3.3 0 0 1 0 6.2M17.6 14.3a6 6 0 0 1 3.4 5.2\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"video": [
+"r",
+"<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2.8\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 8.8v6.4l5.4-3.2z\" fill=\"COLOUR\"/>"
+],
+"wallpaper": [
+"p",
+"<rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3.5 14l4.5-4 4 3.5 3-2.5 5.5 4.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8.5 20.5h7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"webapp": [
+"b",
+"<rect x=\"3\" y=\"4.5\" width=\"18\" height=\"15\" rx=\"2.3\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3 9.2h18\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6\" cy=\"6.9\" r=\".9\" fill=\"COLOUR\"/><circle cx=\"8.8\" cy=\"6.9\" r=\".9\" fill=\"COLOUR\"/><path d=\"M10 14.3h4\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+],
+"windows": [
+"c",
+"<rect x=\"3\" y=\"4.5\" width=\"12.5\" height=\"10.5\" rx=\"1.9\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M3 8.3h12.5\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M9 15v2.7a1.8 1.8 0 0 0 1.8 1.8h8.4a1.8 1.8 0 0 0 1.8-1.8v-6.4a1.8 1.8 0 0 0-1.8-1.8h-3.7\" fill=\"none\" stroke=\"COLOUR\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+]
+},
+"names": {
+"accessories-calculator": "calculator",
+"accessories-character-map": "omega",
+"accessories-text-editor": "editor",
+"alacarte": "grid",
+"applets-screenshooter": "screenshot",
+"applications-accessories": "pencil",
+"applications-all": "grid",
+"applications-chat": "heart",
+"applications-development": "code",
+"applications-education": "cap",
+"applications-featured": "store",
+"applications-fonts": "font",
+"applications-games": "game",
+"applications-graphics": "palette",
+"applications-internet": "globe",
+"applications-multimedia": "video",
+"applications-office": "briefcase",
+"applications-other": "grid",
+"applications-science": "flask",
+"applications-system": "gear",
+"applications-utilities": "gear",
+"applications-webapps": "webapp",
+"applications-webbrowsers": "globe",
+"baobab": "usage",
+"blueman": "nearby",
+"bulky": "rename",
+"ca.desrt.dconf-editor": "gear",
+"caja": "files",
+"cheese": "camera",
+"cinnamon-settings": "settings",
+"cinnamon-virtual-keyboard": "keyboard",
+"cs-actions": "menu",
+"cs-applets": "applet",
+"cs-backgrounds": "wallpaper",
+"cs-bluetooth": "nearby",
+"cs-cat-admin": "gear",
+"cs-cat-appearance": "roller",
+"cs-cat-hardware": "chip",
+"cs-cat-prefs": "settings",
+"cs-category-view": "grid",
+"cs-color": "drop",
+"cs-date-time": "clock",
+"cs-default-applications": "star",
+"cs-desklets": "desklet",
+"cs-desktop": "desktop",
+"cs-desktop-effects": "sparkle",
+"cs-display": "display",
+"cs-drivers": "chip",
+"cs-extensions": "blocks",
+"cs-firewall": "shield",
+"cs-fonts": "font",
+"cs-general": "settings",
+"cs-gestures": "gesture",
+"cs-info": "info",
+"cs-input-method": "typing",
+"cs-keyboard": "keyboard",
+"cs-language": "globe",
+"cs-login": "onoff",
+"cs-mouse": "mouse",
+"cs-network": "network",
+"cs-nightlight": "moon",
+"cs-notifications": "bell",
+"cs-overview": "spaces",
+"cs-panel": "panel",
+"cs-power": "battery",
+"cs-printer": "printer",
+"cs-privacy": "privacy",
+"cs-screensaver": "lock",
+"cs-scrollbar-style": "scroll",
+"cs-sound": "sound",
+"cs-sources": "servers",
+"cs-startup-programs": "bolt",
+"cs-tablet": "tablet",
+"cs-themes": "roller",
+"cs-thunderbolt": "plug",
+"cs-universal-access": "person",
+"cs-user": "user",
+"cs-user-accounts": "users",
+"cs-windows": "windows",
+"cs-workspaces": "spaces",
+"deja-dup": "restore",
+"engrampa": "archive",
+"eog": "image",
+"evince": "document",
+"file-roller": "archive",
+"fingwit": "key",
+"gnome-calculator": "calculator",
+"gnome-calendar": "calendar",
+"gnome-characters": "omega",
+"gnome-control-center": "settings",
+"gnome-disks": "disk",
+"gnome-online-accounts-gtk": "users",
+"gnome-power-manager": "battery",
+"gnome-power-statistics": "battery",
+"gnome-screenshot": "screenshot",
+"gnome-system-monitor": "monitor",
+"gnome-terminal": "terminal",
+"gucharmap": "omega",
+"gufw": "shield",
+"help-browser": "help",
+"ibus": "typing",
+"ibus-setup": "typing",
+"internet-mail": "mail",
+"lightdm-settings": "onoff",
+"mate-calc": "calculator",
+"mate-desktop": "desktop",
+"mate-panel": "panel",
+"mate-system-monitor": "monitor",
+"mate-terminal": "terminal",
+"mint-dev-settings": "code",
+"mintbackup": "restore",
+"mintdrivers": "chip",
+"mintinstall": "store",
+"mintlocale-im": "typing",
+"mintreport": "info",
+"mintsources": "servers",
+"mintstick": "stick",
+"mintsysadm": "gear",
+"mintsysadm-settings-user": "gear",
+"mintsysadm-users": "users",
+"mintupdate": "update",
+"mintupgrade": "update",
+"mintwelcome": "star",
+"multimedia-volume-control": "sound",
+"nemo": "files",
+"office-calendar": "calendar",
+"onboard": "keyboard",
+"org.gnome.Calculator": "calculator",
+"org.gnome.Calendar": "calendar",
+"org.gnome.Characters": "omega",
+"org.gnome.Cheese": "camera",
+"org.gnome.Console": "terminal",
+"org.gnome.Devhelp": "code",
+"org.gnome.DiskUtility": "disk",
+"org.gnome.Evince": "document",
+"org.gnome.Evolution-alarm-notify": "bell",
+"org.gnome.Extensions": "blocks",
+"org.gnome.FileRoller": "archive",
+"org.gnome.Files": "files",
+"org.gnome.Loupe": "image",
+"org.gnome.Meld": "compare",
+"org.gnome.Music": "music",
+"org.gnome.Nautilus": "files",
+"org.gnome.Papers": "document",
+"org.gnome.PowerStats": "battery",
+"org.gnome.Rhythmbox3": "music",
+"org.gnome.Screenshot": "screenshot",
+"org.gnome.Settings": "settings",
+"org.gnome.Shell.Extensions": "blocks",
+"org.gnome.SimpleScan": "scanner",
+"org.gnome.Snapshot": "camera",
+"org.gnome.Software": "store",
+"org.gnome.SystemMonitor": "monitor",
+"org.gnome.Tecla": "keyboard",
+"org.gnome.Terminal": "terminal",
+"org.gnome.Terminal.Preferences": "terminal",
+"org.gnome.TextEditor": "editor",
+"org.gnome.Totem": "video",
+"org.gnome.Yelp": "help",
+"org.gnome.baobab": "usage",
+"org.gnome.clocks": "clock",
+"org.gnome.eog": "image",
+"org.gnome.font-viewer": "font",
+"org.gnome.gedit": "editor",
+"org.gnome.seahorse.Application": "key",
+"pix": "image",
+"pluma": "editor",
+"preferences-color": "drop",
+"preferences-desktop": "settings",
+"preferences-desktop-accessibility": "person",
+"preferences-desktop-display": "display",
+"preferences-desktop-font": "font",
+"preferences-desktop-input-method": "typing",
+"preferences-desktop-keyboard": "keyboard",
+"preferences-desktop-keyboard-shortcuts": "keyboard",
+"preferences-desktop-locale": "globe",
+"preferences-desktop-mouse": "mouse",
+"preferences-desktop-peripherals": "chip",
+"preferences-desktop-screensaver": "lock",
+"preferences-desktop-theme": "roller",
+"preferences-desktop-wallpaper": "wallpaper",
+"preferences-system": "settings",
+"preferences-system-firewall": "shield",
+"preferences-system-network": "network",
+"preferences-system-notifications": "bell",
+"preferences-system-privacy": "privacy",
+"preferences-system-time": "clock",
+"preferences-system-windows": "windows",
+"preferences-ubuntu-panel": "panel",
+"rhythmbox": "music",
+"seahorse": "key",
+"session-properties": "bolt",
+"simple-scan": "scanner",
+"software-properties": "servers",
+"software-properties-mint": "servers",
+"software-update-available": "update",
+"sticky": "note",
+"system-file-manager": "files",
+"system-software-install": "store",
+"system-software-update": "update",
+"system-users": "users",
+"thingy": "books",
+"thunar": "files",
+"timeshift": "restore",
+"utilities-system-monitor": "monitor",
+"utilities-terminal": "terminal",
+"video-display-settings": "display",
+"webapp-manager": "webapp",
+"xed": "editor",
+"xfce4-terminal": "terminal",
+"xplayer": "video",
+"xreader": "document",
+"xviewer": "image",
+"yelp": "help"
+}
+}

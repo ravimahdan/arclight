@@ -1,0 +1,78 @@
+{
+ "name": "arclight",
+ "displayName": "Arclight",
+ "publisher": "local",
+ "version": "1.1.0",
+ "description": "Matches the Arclight desktop theme",
+ "license": "GPL-3.0-or-later",
+ "engines": {
+  "vscode": "^1.75.0"
+ },
+ "categories": [
+  "Themes"
+ ],
+ "contributes": {
+  "themes": [
+   {
+    "label": "Arclight",
+    "uiTheme": "vs-dark",
+    "path": "./themes/Arclight.json"
+   },
+   {
+    "label": "Arclight Light",
+    "uiTheme": "vs",
+    "path": "./themes/Arclight-Light.json"
+   },
+   {
+    "label": "Arclight Ember",
+    "uiTheme": "vs-dark",
+    "path": "./themes/Arclight-Ember.json"
+   },
+   {
+    "label": "Arclight Ember Light",
+    "uiTheme": "vs",
+    "path": "./themes/Arclight-Ember-Light.json"
+   },
+   {
+    "label": "Arclight Fern",
+    "uiTheme": "vs-dark",
+    "path": "./themes/Arclight-Fern.json"
+   },
+   {
+    "label": "Arclight Fern Light",
+    "uiTheme": "vs",
+    "path": "./themes/Arclight-Fern-Light.json"
+   },
+   {
+    "label": "Arclight Iris",
+    "uiTheme": "vs-dark",
+    "path": "./themes/Arclight-Iris.json"
+   },
+   {
+    "label": "Arclight Iris Light",
+    "uiTheme": "vs",
+    "path": "./themes/Arclight-Iris-Light.json"
+   },
+   {
+    "label": "Arclight Rose",
+    "uiTheme": "vs-dark",
+    "path": "./themes/Arclight-Rose.json"
+   },
+   {
+    "label": "Arclight Rose Light",
+    "uiTheme": "vs",
+    "path": "./themes/Arclight-Rose-Light.json"
+   },
+   {
+    "label": "Arclight Cobalt",
+    "uiTheme": "vs-dark",
+    "path": "./themes/Arclight-Cobalt.json"
+   },
+   {
+    "label": "Arclight Cobalt Light",
+    "uiTheme": "vs",
+    "path": "./themes/Arclight-Cobalt-Light.json"
+   }
+  ]
+ }
+}

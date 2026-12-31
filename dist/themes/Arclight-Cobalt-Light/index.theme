@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Arclight-Cobalt-Light
+Comment=Calm paper and arc light. Derived from Mint-Y by Linux Mint, GPL-3+
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Arclight-Cobalt-Light
+MetacityTheme=Arclight-Cobalt-Light
+IconTheme=Arclight-Cobalt-Light
+CursorTheme=Arclight-Cobalt-Light
+ButtonLayout=:minimize,maximize,close

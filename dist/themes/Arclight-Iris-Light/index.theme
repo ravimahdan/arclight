@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Arclight-Iris-Light
+Comment=Calm paper and arc light. Derived from Mint-Y by Linux Mint, GPL-3+
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Arclight-Iris-Light
+MetacityTheme=Arclight-Iris-Light
+IconTheme=Arclight-Iris-Light
+CursorTheme=Arclight-Iris-Light
+ButtonLayout=:minimize,maximize,close

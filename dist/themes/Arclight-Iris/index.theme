@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Arclight-Iris
+Comment=Calm slate and arc light. Derived from Mint-Y-Dark by Linux Mint, GPL-3+
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Arclight-Iris
+MetacityTheme=Arclight-Iris
+IconTheme=Arclight-Iris
+CursorTheme=Arclight-Iris
+ButtonLayout=:minimize,maximize,close

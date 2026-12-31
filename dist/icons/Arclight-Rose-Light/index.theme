@@ -1,0 +1,21 @@
+[Icon Theme]
+Name=Arclight-Rose-Light
+Comment=Arclight folders, app symbols and pointer; other icons from Papirus
+Inherits=Arclight-Rose-Light-Apps,Papirus-Light,Mint-Y,breeze,Adwaita,hicolor
+Example=folder
+
+Directories=16x16/places,scalable/places
+
+[16x16/places]
+Context=Places
+Size=16
+Type=Scalable
+MinSize=8
+MaxSize=27
+
+[scalable/places]
+Context=Places
+Size=64
+Type=Scalable
+MinSize=28
+MaxSize=512
